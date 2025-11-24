@@ -1,0 +1,65 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color:hsl(180, 7%, 91%);
+}
+
+h1{
+    text-align: center;
+    margin-top: 2px;
+    padding: 20px;
+    background-color: hsl(120, 31%, 59%);
+    /* color: white; */
+}
+
+main{
+    margin: auto;
+    max-width: 800px;
+    background-color: white;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px black;
+}
+
+main .headings{
+    border-bottom:3px solid green;
+    font-weight: bold;
+    font-size: 25px;
+    color: green;
+    
+}
+
+main p{
+    font-size: 20px;
+    margin: 10px;
+}
+main p a{
+    text-decoration: none;
+}
+
+main button{
+    padding: 4px 5px;
+    background-color: rgb(16, 168, 16);
+    margin: 10px 7px;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: hsl(120, 64%, 72%);
+    color: black;
+}
+
+footer{
+    text-align: center;
+    background-color: rgb(51, 201, 201);
+    padding: 20px;
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 20px;
+}
